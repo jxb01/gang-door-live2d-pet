@@ -31,7 +31,7 @@
 需要 Windows 10/11 和 Node.js 18+。
 
 ```bash
-git clone https://github.com/<your-name>/gang-door-live2d-pet.git
+git clone https://github.com/jxb01/gang-door-live2d-pet.git
 cd gang-door-live2d-pet
 npm install
 ```
@@ -138,7 +138,7 @@ This repository ships **code only** — no model assets. On first run it downloa
 Windows 10/11 and Node.js 18+.
 
 ```bash
-git clone https://github.com/<your-name>/gang-door-live2d-pet.git
+git clone https://github.com/jxb01/gang-door-live2d-pet.git
 cd gang-door-live2d-pet
 npm install
 ```
