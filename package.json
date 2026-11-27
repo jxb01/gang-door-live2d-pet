@@ -1,0 +1,28 @@
+{
+  "name": "gang-door-live2d-pet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live2D 桌面宠物：透明置顶、可拖动、点击反应、像素级点击穿透 | A Live2D desktop pet for Windows",
+  "main": "main.js",
+  "scripts": {
+    "start": "node scripts/fetch-model.mjs && electron .",
+    "fetch-model": "node scripts/fetch-model.mjs",
+    "capture": "electron . --capture",
+    "selftest": "electron . --selftest"
+  },
+  "keywords": [
+    "live2d",
+    "desktop-pet",
+    "electron",
+    "cubism",
+    "pixi"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "pixi.js": "6.5.10",
+    "pixi-live2d-display": "0.4.0"
+  },
+  "devDependencies": {
+    "electron": "45.5.0"
+  }
+}

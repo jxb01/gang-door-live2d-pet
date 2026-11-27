@@ -1,0 +1,10 @@
+node_modules/
+shots/
+.capture-userdata/
+*.log
+
+# 第三方资源不入库，全部由 scripts/fetch-model.mjs 从官方/上游下载：
+#   模型「刚的门」 → github.com/Xnmk029/L2D_library
+#   Cubism Core   → cubism.live2d.com
+assets/刚的门/
+vendor/*.min.js

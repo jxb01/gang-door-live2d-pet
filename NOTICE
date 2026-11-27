@@ -1,0 +1,26 @@
+NOTICE
+======
+
+本仓库的代码（Electron 外壳、渲染层、构建/下载脚本）采用 MIT 许可，见 LICENSE。
+
+仓库本身不包含任何第三方二进制资源。下面这些文件由 scripts/fetch-model.mjs 在使用者本机下载，
+版权与许可归各自权利人，本项目不分发它们：
+
+1. Live2D Cubism Core
+   文件：vendor/live2dcubismcore.min.js
+   来源：https://cubism.live2d.com/sdk-web/cubismcore/live2dcubismcore.min.js
+   许可：Live2D Proprietary Software License Agreement
+         （文件头注明其为 "Redistributable Code"，可随应用分发，须保留声明）
+   说明：Cubism SDK 的商用条件按 Live2D 官方条款执行，年营收超过阈值的公司需要商业许可。
+
+2. Live2D 模型「刚的门」
+   文件：assets/刚的门/*（.moc3 / .2048/texture_00.png / .physics3.json / .exp3.json 等）
+   来源：https://github.com/Xnmk029/L2D_library（该仓库标注 GPL-3.0）
+   说明：模型由第三方制作，角色形象权利归原作者/权利人。GPL-3.0 是模型仓库对自己打包内容的声明，
+        不构成对角色版权的授权。是否可以使用、修改、公开分发，需使用者自行确认授权范围。
+        本项目只在本地加载它，不随仓库再分发。
+
+3. 上游依赖（通过 npm 安装）
+   Electron                  MIT
+   pixi.js                   MIT
+   pixi-live2d-display       MIT
